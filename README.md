@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052e1a,50:0f9d58,100:1DB954&height=190&section=header&text=&fontSize=0&animation=fadeIn" width="100%" alt="header wave"/>
+<img src="./assets/chroma-waves-header.svg" width="100%" alt="Slowly moving chroma waves"/>
 
 <h3>بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</h3>
 
@@ -150,6 +150,7 @@ The app reads the `audio` and `logo` folders. When a logo has the **same file na
 TheWayIslam-DB
 ├── 📁 audio              # Surahs & Nasheeds (the tracks the app plays)
 ├── 📁 logo               # Cover art, same file name as its audio
+├── 📁 assets             # Animated Chroma Waves banners (README)
 ├── 📁 Pre-Realease_apk   # Early / pre-release APK builds
 ├── 🖼️ TheWayIslam.png    # App logo
 └── 📄 README.md          # You are here
@@ -266,6 +267,6 @@ If TheWayIslam helps you, a ⭐ **star** and sharing it with family and friends 
 
 <i>"Make Your Day With Nasheeds And Surahs"</i>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1DB954,50:0f9d58,100:052e1a&height=140&section=footer" width="100%" alt="footer wave"/>
+<img src="./assets/chroma-waves-footer.svg" width="100%" alt="Slowly moving chroma waves"/>
 
 </div>
