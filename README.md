@@ -7,7 +7,7 @@
 
 <h3>بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</h3>
 
-<img src="./assets/TheWayIslam-round.png" width="180" alt="TheWayIslam logo"/>
+<img src="https://raw.githubusercontent.com/samirjod12/TheWayIslam-DB/main/TheWayIslam.png" width="180" alt="TheWayIslam logo"/>
 
 # TheWayIslam
 
@@ -153,7 +153,7 @@ The app reads the `audio` and `logo` folders. When a logo has the **same file na
 TheWayIslam-DB
 ├── 📁 audio              # Surahs & Nasheeds (the tracks the app plays)
 ├── 📁 logo               # Cover art, same file name as its audio
-├── 📁 assets             # Chroma Waves banners + rounded logo
+├── 📁 assets             # Chroma Waves animated banners (WebP + GIF)
 ├── 📁 Pre-Realease_apk   # Early / pre-release APK builds
 ├── 🖼️ TheWayIslam.png    # App logo
 └── 📄 README.md          # You are here
