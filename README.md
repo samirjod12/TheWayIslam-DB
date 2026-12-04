@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="./assets/chroma-waves-header.svg" width="100%" alt="Slowly moving chroma waves"/>
+<picture>
+  <source srcset="./assets/chroma-waves-header.webp" type="image/webp"/>
+  <img src="./assets/chroma-waves-header-lite.gif" width="100%" alt="Slowly moving chroma waves"/>
+</picture>
 
 <h3>بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</h3>
 
@@ -150,7 +153,7 @@ The app reads the `audio` and `logo` folders. When a logo has the **same file na
 TheWayIslam-DB
 ├── 📁 audio              # Surahs & Nasheeds (the tracks the app plays)
 ├── 📁 logo               # Cover art, same file name as its audio
-├── 📁 assets             # Animated Chroma Waves banners (README)
+├── 📁 assets             # Chroma Waves animated banners (WebP + GIF)
 ├── 📁 Pre-Realease_apk   # Early / pre-release APK builds
 ├── 🖼️ TheWayIslam.png    # App logo
 └── 📄 README.md          # You are here
@@ -267,6 +270,9 @@ If TheWayIslam helps you, a ⭐ **star** and sharing it with family and friends 
 
 <i>"Make Your Day With Nasheeds And Surahs"</i>
 
-<img src="./assets/chroma-waves-footer.svg" width="100%" alt="Slowly moving chroma waves"/>
+<picture>
+  <source srcset="./assets/chroma-waves-footer.webp" type="image/webp"/>
+  <img src="./assets/chroma-waves-footer-lite.gif" width="100%" alt="Slowly moving chroma waves"/>
+</picture>
 
 </div>
